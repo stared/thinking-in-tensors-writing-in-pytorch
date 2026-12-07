@@ -8,6 +8,7 @@ dependencies:
   - pytorch
   - torchvision
   - jupyter
+  - ipywidgets
   - numpy
   - matplotlib
   - scikit-learn
@@ -16,5 +17,6 @@ dependencies:
 
   - pip:
       - seaborn
-      - livelossplot
+      - livelossplot==0.6.2
+      - unidecode
       - openai
